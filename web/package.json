@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@preact/signals": "2.11.4",
+    "@preact/signals": "2.12.0",
     "fflate": "0.8.4",
     "preact": "10.29.8",
     "three": "0.188.0"
